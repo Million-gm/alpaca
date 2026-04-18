@@ -2,6 +2,9 @@
 <head>
 <link rel="stylesheet" href="styles.css"/>
 <script src="script.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"
+    integrity="sha512-BNaRQnYJYiPSqHHDb58B0yaPfCu+Wgds8Gp/gU33kqBtgNS4tSPHuGibyoeqMV/TJlSKda6FXzoEyYGjTe+vXA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 </head>
 <body>
 <div class="title">
@@ -10,7 +13,7 @@
 <div class="main">
     <div class="picture_side">
         
-        <div class="picture">
+        <div class="picture" id="alpaca">
             <img src="res/alpaca/backgrounds/darkblue70.png" id="backgrounds_img"/>
             <img src="res/alpaca/ears/default.png" id="ears_img"/>
             <img src="res/alpaca/neck/default.png" id="neck_img"/>
@@ -24,8 +27,8 @@
 
         </div>
         <div class="rd_button">
-            <input type="button" value="randomize">
-            <input type="button" value="download">
+            <input type="button" value="randomize" onclick="randomize()">
+            <input type="button" value="download" onclick="download()">
         </div>
     </div>
 
@@ -39,12 +42,12 @@
            <a  href="#leg_section"> <button class="acc_button">leg</button></a>
            <a  href="#accessories_section"> <button class="acc_button">accessories</button></a>
            <a  href="#backgrounds_section"> <button class="acc_button">backgrounds</button></a>
+        <a href="#neck_section"> <button class="acc_button">neck</button></a>
         </div>
         <h3>styles</h3>
 
-        <div class="styles">
-            <section id="hair_section" class="sty_acc">
-                <span class="container">
+        <div class="styles"><section id="hair_section" class="sty_acc">
+            <span class="container">
                 <button id="bang" onclick="change_part('hair','bang.png')">bang</button>
                 <button id="curls" onclick="change_part('hair','curls.png')">curls</button>
                 <button id="default" onclick="change_part('hair','default.png')">default</button>
@@ -53,7 +56,14 @@
                 <button id="quiff" onclick="change_part('hair','quiff.png')">quiff</button>
                 <button id="short" onclick="change_part('hair','short.png')">short</button>
             </span>
-            </section>
+        </section><section id="neck_section" class="sty_acc">
+            <span class="container">
+                <button id="bang" onclick="change_part('neck','bend-backward.png')">bend-backward</button>
+                <button id="curls" onclick="change_part('neck','bend-forward.png')">bend-forward</button>
+                <button id="default" onclick="change_part('neck','default.png')">default</button>
+                <button id="elegant" onclick="change_part('neck','thick.png')">thick</button>
+            </span>
+        </section>
             <section id="accessories_section" class="sty_acc">
                                 <span class="container">
 
