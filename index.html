@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<head>
+<link rel="stylesheet" href="styles.css"/>
+<script src="script.js"></script>
+</head>
+<body>
+<div class="title">
+    <h1>Alpaca generator</h1>
+</div>
+<div class="main">
+    <div class="picture_side">
+        
+        <div class="picture">
+            <img src="res/alpaca/backgrounds/darkblue70.png" id="backgrounds_img"/>
+            <img src="res/alpaca/ears/default.png" id="ears_img"/>
+            <img src="res/alpaca/neck/default.png" id="neck_img"/>
+            <img src="res/alpaca/hair/default.png" id="hair_img"/>
+            <img src="res/alpaca/eyes/default.png" id="eyes_img"/>
+            <img src="res/alpaca/accessories/headphone.png" id="accessories_img"/>
+            <img src="res/alpaca/leg/default.png" id="leg_img"/>
+            <img src="res/alpaca/nose.png" id="nose_img"/>            
+            <img src="res/alpaca/mouth/default.png" id="mouth_img"/>
+
+
+        </div>
+        <div class="rd_button">
+            <input type="button" value="randomize">
+            <input type="button" value="download">
+        </div>
+    </div>
+
+    <div class="button_side">
+        <div class="accessories">
+            <h1> Accessorize the alpaca's</h1>
+           <a  href="#Hair_section"> <button class="acc_button">Hair</button></a>
+           <a  href="#ears_section"> <button class="acc_button">ears</button></a>
+           <a  href="#eyes_section"> <button class="acc_button">eyes</button></a>
+           <a  href="#mouth_section"> <button class="acc_button">mouth</button></a>
+           <a  href="#leg_section"> <button class="acc_button">leg</button></a>
+           <a  href="#accessories_section"> <button class="acc_button">accessories</button></a>
+           <a  href="#backgrounds_section"> <button class="acc_button">backgrounds</button></a>
+        </div>
+        <h3>styles</h3>
+
+        <div class="styles">
+            <section id="hair_section" class="sty_acc">
+                <span class="container">
+                <button id="bang" onclick="change_part('hair','bang.png')">bang</button>
+                <button id="curls" onclick="change_part('hair','curls.png')">curls</button>
+                <button id="default" onclick="change_part('hair','default.png')">default</button>
+                <button id="elegant" onclick="change_part('hair','elegant.png')">elegant</button>
+                <button id="fancy" onclick="change_part('hair','fancy.png')">fancy</button>
+                <button id="quiff" onclick="change_part('hair','quiff.png')">quiff</button>
+                <button id="short" onclick="change_part('hair','short.png')">short</button>
+            </span>
+            </section>
+            <section id="accessories_section" class="sty_acc">
+                                <span class="container">
+
+                <button id="earings" onclick="change_part('accessories','earings.png')">earings</button>
+                <button id="flower" onclick="change_part('accessories','flower.png')">flower</button>
+                <button id="glasses" onclick="change_part('accessories','glasses.png')">glasses</button>
+                <button id="headphone" onclick="change_part('accessories','headphone.png')">headphone</button>
+                            </span>
+
+            </section>
+            <section id="backgrounds_section" class="sty_acc">
+                                <span class="container">
+
+                <button id="blue50" onclick="change_part('backgrounds','blue50.png')">blue50</button>
+                <button id="blue60" onclick="change_part('backgrounds','blue60.png')">blue60</button>
+                <button id="blue70" onclick="change_part('backgrounds','blue70.png')">blue70</button>
+                <button id="darkblue30" onclick="change_part('backgrounds','darkblue30.png')">darkblue30</button>
+                <button id="darkblue50" onclick="change_part('backgrounds','darkblue50.png')">darkblue50</button>
+                <button id="darkblue70" onclick="change_part('backgrounds','darkblue70.png')">darkblue70</button>
+                <button id="green50" onclick="change_part('backgrounds','green50.png')">green50</button>
+                <button id="green60" onclick="change_part('backgrounds','green60.png')">green60</button>
+                <button id="green70" onclick="change_part('backgrounds','green70.png')">green70</button>
+                <button id="grey40" onclick="change_part('backgrounds','grey40.png')">grey40</button>
+                <button id="grey70" onclick="change_part('backgrounds','grey70.png')">grey70</button>
+                <button id="grey80" onclick="change_part('backgrounds','grey80.png')">grey80</button>
+                <button id="red50" onclick="change_part('backgrounds','red50.png')">red50</button>
+                <button id="red60" onclick="change_part('backgrounds','red60.png')">red60</button>
+                <button id="red70" onclick="change_part('backgrounds','red70.png')">red70</button>
+                <button id="yellow50" onclick="change_part('backgrounds','yellow50.png')">yellow50</button>
+                <button id="yellow60" onclick="change_part('backgrounds','yellow60.png')">yellow60</button>
+                <button id="yellow70" onclick="change_part('backgrounds','yellow70.png')">yellow70</button>
+                            </span>
+
+            </section>
+            <section id="ears_section" class="sty_acc">
+                                <span class="container">
+
+                <button id="default" onclick="change_part('ears','default.png')">default</button>
+                <button id="tilt-backward" onclick="change_part('ears','tilt-backward.png')">tilt-backward</button>
+                <button id="tilt-forward" onclick="change_part('ears','tilt-forward.png')">tilt-forward</button>
+                            </span>
+
+            </section>
+            <section id="eyes_section" class="sty_acc">
+                                <span class="container">
+
+                <button id="angry" onclick="change_part('eyes','angry.png')">angry</button>
+                <button id="default" onclick="change_part('eyes','default.png')">default</button>
+                <button id="naughty" onclick="change_part('eyes','naughty.png')">naughty</button>
+                <button id="panda" onclick="change_part('eyes','panda.png')">panda</button>
+                <button id="smart" onclick="change_part('eyes','smart.png')">smart</button>
+                <button id="star" onclick="change_part('eyes','star.png')">star</button>
+                            </span>
+
+            </section>
+            <section id="leg_section" class="sty_acc">
+                                <span class="container">
+
+                <button id="bubble-tea" onclick="change_part('leg','bubble-tea.png')">bubble-tea</button>
+                <button id="cookie" onclick="change_part('leg','cookie.png')">cookie</button>
+                <button id="default" onclick="change_part('leg','default.png')">default</button>
+                <button id="game-console" onclick="change_part('leg','game-console.png')">game-console</button>
+                <button id="tilt-backward" onclick="change_part('leg','tilt-backward.png')">tilt-backward</button>
+                <button id="tilt-forward" onclick="change_part('leg','tilt-forward.png')">tilt-forward</button>
+                            </span>
+
+            </section>
+            <section id="mouth_section" class="sty_acc">
+                                <span class="container">
+
+                <button id="astonished" onclick="change_part('mouth','astonished.png')">astonished</button>
+                <button id="default" onclick="change_part('mouth','default.png')">default</button>
+                <button id="eating" onclick="change_part('mouth','eating.png')">eating</button>
+                <button id="laugh" onclick="change_part('mouth','laugh.png')">laugh</button>
+                <button id="toungue" onclick="change_part('mouth','toungue.png')">toungue</button>
+                            </span>
+
+            </section>
+        </div>
+    </div>
+</div>
+</body>
+</html>

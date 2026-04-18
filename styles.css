@@ -1,0 +1,120 @@
+
+body{
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;  
+    background: rgb(218, 217, 173);
+
+}
+h1,h2,h3{
+    color: #041a5f;
+    font-variant: small-caps;
+
+}
+.title>h1{
+    font-size: 2rem;
+    letter-spacing: 0.5em;
+}
+.main{
+    /* height: 100vh; */
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.picture_side{
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+}
+.picture{
+    flex: 1;
+    height: 85%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.picture img{
+    position: absolute;
+    width: 300px;
+}
+.rd_button{
+display: flex;
+flex-wrap: nowrap;
+justify-content: space-evenly;
+}
+.rd_button input{
+    padding: 10px;
+    border-radius: 10%;
+    background-color: #222;
+    color: beige;
+    font-variant: small-caps;
+}
+.button_side{
+    width: 100%;
+    height: 550px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+.accessories{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; 
+    gap: 1vh;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.accessories h1{
+    grid-column: span 3;
+}
+.accessories button{
+background-color: transparent;
+width: 100%;
+padding: 15px 5px;
+border-radius: 20%;
+border:0.7px #3862ec solid;
+
+transition: 0.5s;
+color: #3862ec;
+font-variant: small-caps;
+}
+.accessories button:hover{
+    background-color: #03103b;
+}
+.styles{
+    overflow: hidden;
+    /* flex:1; */
+}
+.sty_acc{
+    height: 100%;
+    overflow:hidden;
+
+    
+}
+.sty_acc button{
+    background-color: transparent;
+    border:0.7px #3862ec solid;
+padding: 10px 5px;
+margin: 1.5vh;
+border-radius: 20%;
+transition: 0.5s;
+color: #3862ec;
+font-variant: small-caps;
+}
+.container{
+    padding: 1px;
+    height: auto;
+    width: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: start;
+    align-items: start;
+}
+.sty_acc button:hover{
+    background-color: #03103b;
+}
+@media screen and (max-width:800px){
+    
+}
